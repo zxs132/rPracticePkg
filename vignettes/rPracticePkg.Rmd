@@ -1,0 +1,33 @@
+---
+title: "rPracticePkg"
+author: "Juan Kim"
+output:
+  rmarkdown::html_vignette:
+    css: styles.css
+vignette: >
+  %\VignetteIndexEntry{rPracticePkg}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+# Overview
+
+This vignette shows the smallest package usage workflow.
+
+```{r}
+library(rPracticePkg)
+```
+
+```{r}
+mat1 <- matrix(1:6, nrow = 2)
+mat2 <- matrix(1:6, nrow = 3)
+
+multiply_matrix_ten_times(mat1, mat2)
+10 * mat1 %*% mat2
+```
+
+```{r}
+data(example_data)
+example_data
+```
+

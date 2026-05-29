@@ -1,0 +1,16 @@
+Package: rPracticePkg
+Type: Package
+Title: Example R Package for Learning
+Version: 1.0.0
+Author: Juan Kim
+Maintainer: Juan Kim <zxs132@yuhs.ac>
+Description: This package demonstrates how to build a basic R package with Rcpp integration, example functions, included data, and a vignette.
+License: file LICENSE
+Depends: R (>= 4.1.0)
+Encoding: UTF-8
+LazyData: true
+Imports: Rcpp
+Suggests: knitr, rmarkdown
+VignetteBuilder: knitr
+LinkingTo: Rcpp
+Built: R 4.4.3; aarch64-apple-darwin20; 2026-05-29 11:32:46 UTC; unix
